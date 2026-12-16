@@ -1,0 +1,242 @@
+{
+  "dataset_id": "textile_qa_v1",
+  "version": 1,
+  "language": "zh-CN",
+  "description": "面向纺织领域知识问答的首轮小规模人工标注评测集。检索指标按目标资料计算，回答质量需依据每题评分要点人工判断。",
+  "questions": [
+    {
+      "id": "TQ001",
+      "category": "纤维材料",
+      "question": "棉纤维主要由什么组成？棉织物通常有哪些特点？",
+      "gold_sources": [
+        "01_纺织纤维基础.txt"
+      ],
+      "answer_points": [
+        "棉纤维主要由纤维素构成",
+        "棉织物通常吸湿性较好",
+        "常见特点包括手感柔软、穿着舒适",
+        "不能仅凭棉这一名称推断强力或缩水率等具体指标"
+      ],
+      "must_not_claim": [
+        "未经资料支持的具体强力、缩水率或耐磨数值"
+      ],
+      "manual_score": {
+        "correctness_0_2": null,
+        "grounded_0_1": null,
+        "citation_0_1": null,
+        "helpfulness_0_2": null
+      }
+    },
+    {
+      "id": "TQ002",
+      "category": "纤维材料",
+      "question": "羊毛制品为什么可能毡缩？",
+      "gold_sources": [
+        "01_纺织纤维基础.txt"
+      ],
+      "answer_points": [
+        "羊毛属于蛋白质纤维",
+        "表面鳞片结构和纤维卷曲是重要形态特征",
+        "湿热和机械作用下可能发生毡缩",
+        "护理方式应遵循产品标识"
+      ],
+      "must_not_claim": [
+        "把所有羊毛制品的洗护方式说成完全相同"
+      ],
+      "manual_score": {
+        "correctness_0_2": null,
+        "grounded_0_1": null,
+        "citation_0_1": null,
+        "helpfulness_0_2": null
+      }
+    },
+    {
+      "id": "TQ003",
+      "category": "纱线指标",
+      "question": "tex 和旦尼尔分别怎样定义？",
+      "gold_sources": [
+        "02_纱线与织物结构.txt"
+      ],
+      "answer_points": [
+        "tex 是每 1000 m 纱线的质量克数",
+        "旦尼尔是每 9000 m 纱线的质量克数",
+        "说明换算或比较时要保留单位"
+      ],
+      "must_not_claim": [
+        "颠倒两个单位对应的长度定义"
+      ],
+      "manual_score": {
+        "correctness_0_2": null,
+        "grounded_0_1": null,
+        "citation_0_1": null,
+        "helpfulness_0_2": null
+      }
+    },
+    {
+      "id": "TQ004",
+      "category": "织物结构",
+      "question": "平纹、斜纹和缎纹的结构或外观有什么区别？",
+      "gold_sources": [
+        "02_纱线与织物结构.txt",
+        "06_纱线结构与织物组织.txt"
+      ],
+      "answer_points": [
+        "平纹经纬纱交替交织且组织点密集",
+        "斜纹具有连续斜向纹路",
+        "缎纹交织点分散且表面通常较平滑",
+        "实际性能还受经纬密度、纱线规格、纤维组成和整理影响"
+      ],
+      "must_not_claim": [
+        "仅凭组织名称断言具体强力或耐磨等级"
+      ],
+      "manual_score": {
+        "correctness_0_2": null,
+        "grounded_0_1": null,
+        "citation_0_1": null,
+        "helpfulness_0_2": null
+      }
+    },
+    {
+      "id": "TQ005",
+      "category": "染整工艺",
+      "question": "活性染料染色需要关注哪些工艺条件？",
+      "gold_sources": [
+        "03_染色与色牢度基础.txt",
+        "07_染整工艺与色牢度.txt"
+      ],
+      "answer_points": [
+        "考虑纤维化学组成和染料类别",
+        "考虑染液条件、温度与时间、浴比和助剂",
+        "考虑设备与前处理",
+        "具体参数依经过验证的配方、设备条件和产品要求确定"
+      ],
+      "must_not_claim": [
+        "资料没有提供的具体温度、时间、pH 或助剂用量"
+      ],
+      "manual_score": {
+        "correctness_0_2": null,
+        "grounded_0_1": null,
+        "citation_0_1": null,
+        "helpfulness_0_2": null
+      }
+    },
+    {
+      "id": "TQ006",
+      "category": "色牢度检测",
+      "question": "耐摩擦色牢度和耐皂洗色牢度有什么区别？",
+      "gold_sources": [
+        "03_染色与色牢度基础.txt",
+        "07_染整工艺与色牢度.txt"
+      ],
+      "answer_points": [
+        "耐摩擦项目评价规定摩擦作用下向摩擦布转移颜色的情况",
+        "耐皂洗项目使用规定洗涤介质和处理条件",
+        "两者试验条件和评价方式不同",
+        "一个项目结果不能替代另一个项目"
+      ],
+      "must_not_claim": [
+        "未经标准全文支持的具体设备参数或循环次数"
+      ],
+      "manual_score": {
+        "correctness_0_2": null,
+        "grounded_0_1": null,
+        "citation_0_1": null,
+        "helpfulness_0_2": null
+      }
+    },
+    {
+      "id": "TQ007",
+      "category": "纺织检测",
+      "question": "纤维含量标识和纤维含量定量分析是一回事吗？",
+      "gold_sources": [
+        "04_纺织品检测与标准索引.txt",
+        "纺织检测标准入门.txt"
+      ],
+      "answer_points": [
+        "两者不是同一任务",
+        "标识规则规定纤维名称和含量信息如何表达",
+        "定量分析按方法测定混纺纺织品的纤维组分",
+        "可查询 GB/T 29862 和 GB/T 2910 系列并核对现行版本"
+      ],
+      "must_not_claim": [
+        "把标准摘要当作标准全文或检测结论"
+      ],
+      "manual_score": {
+        "correctness_0_2": null,
+        "grounded_0_1": null,
+        "citation_0_1": null,
+        "helpfulness_0_2": null
+      }
+    },
+    {
+      "id": "TQ008",
+      "category": "织物结构",
+      "question": "针织物为什么通常比机织物更容易延伸？",
+      "gold_sources": [
+        "02_纱线与织物结构.txt",
+        "06_纱线结构与织物组织.txt"
+      ],
+      "answer_points": [
+        "针织物由纱线弯曲成圈并相互串套",
+        "线圈结构使许多针织物具有较大的延伸性和柔软性",
+        "不同针织结构、纱线和整理条件会造成差异"
+      ],
+      "must_not_claim": [
+        "所有针织物延伸性都高于所有机织物"
+      ],
+      "manual_score": {
+        "correctness_0_2": null,
+        "grounded_0_1": null,
+        "citation_0_1": null,
+        "helpfulness_0_2": null
+      }
+    },
+    {
+      "id": "TQ009",
+      "category": "质量检测",
+      "question": "判断一份纺织品检测报告是否合格，需要先核对什么？",
+      "gold_sources": [
+        "08_纺织品质量检测与指标.txt",
+        "04_纺织品检测与标准索引.txt"
+      ],
+      "answer_points": [
+        "明确产品要求和适用判定规则",
+        "核对标准编号、版本和测试项目",
+        "核对试样、方法、条件、单位和结果",
+        "不能脱离适用标准和客户规范只看单个数值下结论"
+      ],
+      "must_not_claim": [
+        "仅凭某个孤立指标判定所有产品合格"
+      ],
+      "manual_score": {
+        "correctness_0_2": null,
+        "grounded_0_1": null,
+        "citation_0_1": null,
+        "helpfulness_0_2": null
+      }
+    },
+    {
+      "id": "TQ010",
+      "category": "纤维材料",
+      "question": "涤纶的吸湿性和尺寸稳定性通常有什么特点？",
+      "gold_sources": [
+        "01_纺织纤维基础.txt",
+        "05_纤维性能与鉴别.txt"
+      ],
+      "answer_points": [
+        "涤纶通常尺寸稳定性较好",
+        "吸湿性相对较低",
+        "实际表现会受纤维形态、纱线结构、织物组织、混纺比例和后整理影响"
+      ],
+      "must_not_claim": [
+        "无条件保证所有涤纶产品的具体性能数值"
+      ],
+      "manual_score": {
+        "correctness_0_2": null,
+        "grounded_0_1": null,
+        "citation_0_1": null,
+        "helpfulness_0_2": null
+      }
+    }
+  ]
+}
